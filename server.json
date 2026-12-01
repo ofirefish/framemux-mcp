@@ -1,0 +1,17 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.framemux/mcp",
+  "description": "Discover AI video, image, and audio models (Kling, Seedance, Veo, Nano Banana, GPT Image, Suno, ElevenLabs), check live credit estimates, and create authorized text generations on one balance.",
+  "version": "1.0.0",
+  "websiteUrl": "https://framemux.com/for-agents",
+  "repository": {
+    "url": "https://github.com/ofirefish/framemux-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.framemux.com/mcp"
+    }
+  ]
+}
